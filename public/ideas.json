@@ -1,152 +1,152 @@
 {
- "updated": "2026-11-29T13:59:57.874Z",
+ "updated": "2026-11-30T16:41:25.953Z",
  "items": [
   {
-   "p": "A quick idea generator for games",
-   "a": [
-    "friends",
-    "hobbyists",
-    "artists"
-   ],
-   "t": [
-    "Shareable result card",
-    "Includes a mascot",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/fxceless/victory-fork"
-  },
-  {
-   "p": "A plain-English guide to AI tools",
-   "a": [
-    "office workers",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Powered by a chatbot",
-    "Zero sign-up",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
-  },
-  {
-   "p": "A plain-English guide to Git",
-   "a": [
-    "self-taught developers",
-    "bootcamp grads",
-    "junior developers"
-   ],
-   "t": [
-    "Built around a streak",
-    "Has a leaderboard",
-    "Works offline"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/quartzdev666/windows-pdf-editor"
-  },
-  {
-   "p": "A quick idea generator for photos",
+   "p": "Share your games in one tap",
    "a": [
     "hobbyists",
-    "friends",
-    "artists"
-   ],
-   "t": [
-    "Uses a single button",
-    "Shareable result card",
-    "Has a countdown timer"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/Quill400/windows-image-viewer"
-  },
-  {
-   "p": "A weekly photos challenge",
-   "a": [
     "artists",
-    "hobbyists",
     "teenagers"
    ],
    "t": [
     "Works offline",
     "Includes a mascot",
-    "Shareable result card"
+    "Has a countdown timer"
    ],
    "source": "GitHub",
-   "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter"
+   "url": "https://github.com/fxceless/victory-fork"
   },
   {
-   "p": "A weekly music challenge",
+   "p": "A cheat-sheet app for SQL",
    "a": [
-    "friends",
-    "teenagers",
-    "artists"
+    "bootcamp grads",
+    "junior developers",
+    "career switchers"
    ],
    "t": [
+    "Has a leaderboard",
     "Works offline",
+    "Gamified with badges"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/quartzdev666/windows-pdf-editor"
+  },
+  {
+   "p": "Share your photos in one tap",
+   "a": [
+    "artists",
+    "students",
+    "hobbyists"
+   ],
+   "t": [
     "Uses a single button",
-    "Shareable result card"
+    "Includes a mascot",
+    "Works offline"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/Quill400/windows-image-viewer"
+  },
+  {
+   "p": "Learn Git in 10 minutes a day",
+   "a": [
+    "students",
+    "junior developers",
+    "career switchers"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Has a leaderboard",
+    "Built around a streak"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/flint63-code/gitdesk-windows"
+  },
+  {
+   "p": "A weekly writing challenge",
+   "a": [
+    "artists",
+    "students",
+    "teenagers"
+   ],
+   "t": [
+    "Includes a mascot",
+    "Uses a single button",
+    "Has a countdown timer"
    ],
    "source": "GitHub",
    "url": "https://github.com/nocta1554/windows-video-downloader-gui"
   },
   {
-   "p": "Share your games in one tap",
+   "p": "Everyday jobs made easier with AI",
    "a": [
-    "teenagers",
-    "artists",
-    "hobbyists"
+    "students",
+    "freelancers",
+    "office workers"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Reads out loud",
+    "Shareable result card"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/sol1560/Captae"
+  },
+  {
+   "p": "Share your drawing in one tap",
+   "a": [
+    "hobbyists",
+    "students",
+    "artists"
+   ],
+   "t": [
+    "Shareable result card",
+    "Includes a mascot",
+    "Has a countdown timer"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/leaf7684/windows-modern-media-player"
+  },
+  {
+   "p": "A quick idea generator for games",
+   "a": [
+    "students",
+    "friends",
+    "teenagers"
    ],
    "t": [
     "Uses a single button",
-    "Works offline",
-    "Has a countdown timer"
+    "Has a countdown timer",
+    "Includes a mascot"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50667726"
   },
   {
-   "p": "Learn the terminal in 10 minutes a day",
+   "p": "A cheat-sheet app for the terminal",
    "a": [
-    "students",
-    "bootcamp grads",
-    "junior developers"
+    "career switchers",
+    "self-taught developers",
+    "bootcamp grads"
    ],
    "t": [
+    "One screen only",
     "Built around a streak",
-    "Gamified with badges",
-    "One screen only"
+    "Works offline"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50677091"
   },
   {
-   "p": "A polite nag for focus time",
-   "a": [
-    "new parents",
-    "students",
-    "remote workers"
-   ],
-   "t": [
-    "Sends one daily nudge",
-    "Uses a single button",
-    "Syncs with a calendar"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50651099"
-  },
-  {
-   "p": "Everyday jobs made easier with AI tools",
+   "p": "Everyday jobs made easier with prompting",
    "a": [
     "students",
-    "teachers",
+    "office workers",
     "freelancers"
    ],
    "t": [
-    "Powered by a chatbot",
+    "Reads out loud",
     "Uses a single button",
-    "Reads out loud"
+    "Zero sign-up"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50680411"
@@ -154,62 +154,62 @@
   {
    "p": "A daily tip for using AI",
    "a": [
-    "students",
     "freelancers",
-    "small shops"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Reads out loud",
-    "Uses a single button"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50675831"
-  },
-  {
-   "p": "A plain-English guide to AI",
-   "a": [
-    "small shops",
-    "students",
+    "teachers",
     "office workers"
    ],
    "t": [
-    "Powered by a chatbot",
+    "Uses a single button",
     "Reads out loud",
-    "Shareable result card"
+    "Zero sign-up"
    ],
    "source": "dev.to",
    "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl"
   },
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "A plain-English guide to AI",
    "a": [
+    "teachers",
     "freelancers",
-    "students",
-    "teachers"
+    "office workers"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Shareable result card",
-    "Reads out loud"
+    "Reads out loud",
+    "Uses a single button",
+    "Zero sign-up"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50684551"
+   "source": "dev.to",
+   "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7"
+  },
+  {
+   "p": "Learn the terminal in 10 minutes a day",
+   "a": [
+    "bootcamp grads",
+    "junior developers",
+    "self-taught developers"
+   ],
+   "t": [
+    "Built around a streak",
+    "One screen only",
+    "Works offline"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/theatomicshift/building-clockwork-an-ai-native-2d-game-engine-verified-end-to-end-with-kane-cli-3j2n"
   },
   {
    "p": "A cheat-sheet app for Git",
    "a": [
     "bootcamp grads",
-    "junior developers",
-    "students"
+    "career switchers",
+    "self-taught developers"
    ],
    "t": [
-    "Built around a streak",
-    "Works offline",
-    "Gamified with badges"
+    "Has a leaderboard",
+    "One screen only",
+    "Works offline"
    ],
-   "source": "dev.to",
-   "url": "https://dev.to/devel0mer/git-bisect-doesnt-work-on-lockfiles-so-i-built-whichdep-4d37"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50699208"
   }
  ]
 }
