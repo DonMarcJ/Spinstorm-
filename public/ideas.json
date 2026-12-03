@@ -1,125 +1,230 @@
 {
- "updated": "2026-12-01T23:35:44.761Z",
+ "updated": "2026-12-03T04:43:55.944Z",
  "items": [
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "Learn APIs in 10 minutes a day",
    "a": [
-    "students",
-    "small shops",
-    "office workers"
+    "career switchers",
+    "self-taught developers",
+    "junior developers"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Uses a single button",
-    "Shareable result card"
+    "Works offline",
+    "Gamified with badges",
+    "One screen only"
    ],
    "source": "GitHub",
-   "url": "https://github.com/sol1560/Captae"
+   "url": "https://github.com/wrong-nebula/forma"
   },
   {
-   "p": "A quick idea generator for games",
+   "p": "Share your games in one tap",
    "a": [
-    "hobbyists",
-    "artists",
-    "teenagers"
+    "teenagers",
+    "students",
+    "artists"
    ],
    "t": [
     "Shareable result card",
-    "Includes a mascot",
-    "Works offline"
+    "Works offline",
+    "Uses a single button"
    ],
    "source": "GitHub",
    "url": "https://github.com/dazacode/vilauncher"
   },
   {
-   "p": "A daily tip for using prompting",
+   "p": "Everyday jobs made easier with AI",
    "a": [
     "teachers",
-    "students",
-    "office workers"
+    "freelancers",
+    "small shops"
    ],
    "t": [
-    "Shareable result card",
     "Uses a single button",
-    "Powered by a chatbot"
+    "Shareable result card",
+    "Zero sign-up"
    ],
    "source": "GitHub",
-   "url": "https://github.com/Moh4696/inkworks-skill"
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
   },
   {
-   "p": "Everyday jobs made easier with prompting",
+   "p": "A weekly photos challenge",
    "a": [
-    "office workers",
-    "teachers",
+    "teenagers",
+    "artists",
     "students"
    ],
    "t": [
-    "Shareable result card",
-    "Zero sign-up",
+    "Uses a single button",
+    "Works offline",
+    "Shareable result card"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/antfu/img-auto-parallax"
+  },
+  {
+   "p": "A plain-English guide to AI",
+   "a": [
+    "students",
+    "office workers",
+    "teachers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Reads out loud",
     "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/Root0ne/gguf-radar"
+  },
+  {
+   "p": "A plain-English guide to AI tools",
+   "a": [
+    "students",
+    "freelancers",
+    "office workers"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Powered by a chatbot",
+    "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/finiteloop/truss"
+  },
+  {
+   "p": "Everyday jobs made easier with AI tools",
+   "a": [
+    "teachers",
+    "office workers",
+    "small shops"
+   ],
+   "t": [
+    "Uses a single button",
+    "Zero sign-up",
+    "Powered by a chatbot"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50713581"
   },
   {
-   "p": "A daily tip for using AI",
+   "p": "Languages, made social",
    "a": [
-    "office workers",
+    "job seekers",
     "teachers",
-    "small shops"
+    "students"
    ],
    "t": [
-    "Shareable result card",
-    "Zero sign-up",
-    "Uses a single button"
+    "Daily five-minute limit",
+    "Reads out loud",
+    "Gamified with badges"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50715415"
+   "url": "https://news.ycombinator.com/item?id=50727375"
   },
   {
-   "p": "A plain-English guide to AI",
+   "p": "A cheat-sheet app for SQL",
    "a": [
-    "small shops",
-    "freelancers",
-    "teachers"
+    "students",
+    "career switchers",
+    "bootcamp grads"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Shareable result card",
-    "Zero sign-up"
+    "Has a leaderboard",
+    "One screen only",
+    "Gamified with badges"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl"
+   "url": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf"
   },
   {
-   "p": "A plain-English guide to SQL",
+   "p": "A study buddy for languages",
    "a": [
-    "self-taught developers",
-    "students",
-    "career switchers"
+    "teachers",
+    "immigrants",
+    "job seekers"
    ],
    "t": [
+    "Daily five-minute limit",
+    "Gamified with badges",
+    "Reads out loud"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50704833"
+  },
+  {
+   "p": "Learn SQL in 10 minutes a day",
+   "a": [
+    "career switchers",
+    "self-taught developers",
+    "students"
+   ],
+   "t": [
+    "Has a leaderboard",
     "One screen only",
-    "Works offline",
-    "Built around a streak"
+    "Works offline"
    ],
    "source": "dev.to",
    "url": "https://dev.to/theatomicshift/building-clockwork-an-ai-native-2d-game-engine-verified-end-to-end-with-kane-cli-3j2n"
   },
   {
-   "p": "A one-screen app for focus time",
+   "p": "A daily tip for using AI",
    "a": [
-    "teachers",
+    "office workers",
     "freelancers",
-    "remote workers"
+    "students"
    ],
    "t": [
-    "Syncs with a calendar",
-    "Sends one daily nudge",
-    "One screen only"
+    "Powered by a chatbot",
+    "Reads out loud",
+    "Zero sign-up"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf"
+  },
+  {
+   "p": "A daily tip for using AI tools",
+   "a": [
+    "small shops",
+    "freelancers",
+    "office workers"
+   ],
+   "t": [
+    "Reads out loud",
+    "Zero sign-up",
+    "Uses a single button"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/edycutjong/our-schema-diff-saw-2-changes-replaying-the-agents-real-calls-found-5-that-came-back-different-2jlh"
+  },
+  {
+   "p": "Bite-sized languages on your phone",
+   "a": [
+    "job seekers",
+    "immigrants",
+    "students"
+   ],
+   "t": [
+    "Reads out loud",
+    "Daily five-minute limit",
+    "Has a leaderboard"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50720041"
+   "url": "https://news.ycombinator.com/item?id=50736541"
+  },
+  {
+   "p": "Dead-simple invoicing",
+   "a": [
+    "street vendors",
+    "couples",
+    "small shops"
+   ],
+   "t": [
+    "Works over SMS",
+    "Works offline",
+    "One screen only"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/nocturntools/steal-this-n8n-workflow-check-every-supplier-invoice-against-anaf-automatically-json-included-550c"
   }
  ]
 }
