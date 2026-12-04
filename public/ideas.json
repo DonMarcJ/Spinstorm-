@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-03T04:43:55.944Z",
+ "updated": "2026-12-04T05:48:17.675Z",
  "items": [
   {
-   "p": "Learn APIs in 10 minutes a day",
+   "p": "A plain-English guide to debugging",
    "a": [
-    "career switchers",
+    "bootcamp grads",
     "self-taught developers",
     "junior developers"
    ],
    "t": [
-    "Works offline",
+    "Built around a streak",
     "Gamified with badges",
     "One screen only"
    ],
@@ -17,46 +17,31 @@
    "url": "https://github.com/wrong-nebula/forma"
   },
   {
-   "p": "Share your games in one tap",
+   "p": "A daily tip for using AI",
    "a": [
-    "teenagers",
-    "students",
-    "artists"
-   ],
-   "t": [
-    "Shareable result card",
-    "Works offline",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/dazacode/vilauncher"
-  },
-  {
-   "p": "Everyday jobs made easier with AI",
-   "a": [
-    "teachers",
+    "office workers",
     "freelancers",
     "small shops"
    ],
    "t": [
-    "Uses a single button",
     "Shareable result card",
-    "Zero sign-up"
+    "Zero sign-up",
+    "Powered by a chatbot"
    ],
    "source": "GitHub",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
   },
   {
-   "p": "A weekly photos challenge",
+   "p": "Share your photos in one tap",
    "a": [
-    "teenagers",
     "artists",
+    "teenagers",
     "students"
    ],
    "t": [
+    "Shareable result card",
     "Uses a single button",
-    "Works offline",
-    "Shareable result card"
+    "Has a countdown timer"
    ],
    "source": "GitHub",
    "url": "https://github.com/antfu/img-auto-parallax"
@@ -64,28 +49,13 @@
   {
    "p": "A plain-English guide to AI",
    "a": [
-    "students",
-    "office workers",
-    "teachers"
+    "small shops",
+    "teachers",
+    "students"
    ],
    "t": [
     "Powered by a chatbot",
     "Reads out loud",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/Root0ne/gguf-radar"
-  },
-  {
-   "p": "A plain-English guide to AI tools",
-   "a": [
-    "students",
-    "freelancers",
-    "office workers"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Powered by a chatbot",
     "Uses a single button"
    ],
    "source": "GitHub",
@@ -94,44 +64,89 @@
   {
    "p": "Everyday jobs made easier with AI tools",
    "a": [
+    "freelancers",
     "teachers",
-    "office workers",
     "small shops"
    ],
    "t": [
-    "Uses a single button",
     "Zero sign-up",
+    "Uses a single button",
     "Powered by a chatbot"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/NebuSec/ArtexPot"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
+    "office workers",
+    "small shops",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Shareable result card",
+    "Reads out loud"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/RX-003/g1-multiline-research"
+  },
+  {
+   "p": "A quick idea generator for games",
+   "a": [
+    "friends",
+    "hobbyists",
+    "students"
+   ],
+   "t": [
+    "Works offline",
+    "Has a countdown timer",
+    "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/Swordpdf/ps5-mvfg"
+  },
+  {
+   "p": "A daily tip for using prompting",
+   "a": [
+    "small shops",
+    "freelancers",
+    "students"
+   ],
+   "t": [
+    "Reads out loud",
+    "Uses a single button",
+    "Zero sign-up"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50713581"
   },
   {
-   "p": "Languages, made social",
+   "p": "A weekly games challenge",
    "a": [
-    "job seekers",
-    "teachers",
+    "artists",
+    "teenagers",
     "students"
    ],
    "t": [
-    "Daily five-minute limit",
-    "Reads out loud",
-    "Gamified with badges"
+    "Shareable result card",
+    "Includes a mascot",
+    "Has a countdown timer"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50727375"
+   "url": "https://news.ycombinator.com/item?id=50706875"
   },
   {
-   "p": "A cheat-sheet app for SQL",
+   "p": "A cheat-sheet app for debugging",
    "a": [
-    "students",
-    "career switchers",
-    "bootcamp grads"
+    "self-taught developers",
+    "bootcamp grads",
+    "career switchers"
    ],
    "t": [
+    "Gamified with badges",
     "Has a leaderboard",
-    "One screen only",
-    "Gamified with badges"
+    "Works offline"
    ],
    "source": "dev.to",
    "url": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf"
@@ -139,88 +154,58 @@
   {
    "p": "A study buddy for languages",
    "a": [
+    "students",
     "teachers",
-    "immigrants",
     "job seekers"
    ],
    "t": [
-    "Daily five-minute limit",
+    "Has a leaderboard",
     "Gamified with badges",
-    "Reads out loud"
+    "Daily five-minute limit"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50704833"
   },
   {
-   "p": "Learn SQL in 10 minutes a day",
+   "p": "A cheat-sheet app for SQL",
    "a": [
-    "career switchers",
     "self-taught developers",
-    "students"
+    "career switchers",
+    "junior developers"
    ],
    "t": [
     "Has a leaderboard",
     "One screen only",
-    "Works offline"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/theatomicshift/building-clockwork-an-ai-native-2d-game-engine-verified-end-to-end-with-kane-cli-3j2n"
-  },
-  {
-   "p": "A daily tip for using AI",
-   "a": [
-    "office workers",
-    "freelancers",
-    "students"
-   ],
-   "t": [
-    "Powered by a chatbot",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf"
-  },
-  {
-   "p": "A daily tip for using AI tools",
-   "a": [
-    "small shops",
-    "freelancers",
-    "office workers"
-   ],
-   "t": [
-    "Reads out loud",
-    "Zero sign-up",
-    "Uses a single button"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/edycutjong/our-schema-diff-saw-2-changes-replaying-the-agents-real-calls-found-5-that-came-back-different-2jlh"
-  },
-  {
-   "p": "Bite-sized languages on your phone",
-   "a": [
-    "job seekers",
-    "immigrants",
-    "students"
-   ],
-   "t": [
-    "Reads out loud",
-    "Daily five-minute limit",
-    "Has a leaderboard"
+    "Gamified with badges"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50736541"
+   "url": "https://news.ycombinator.com/item?id=50751206"
   },
   {
-   "p": "Dead-simple invoicing",
+   "p": "Learn the terminal in 10 minutes a day",
    "a": [
-    "street vendors",
-    "couples",
-    "small shops"
+    "junior developers",
+    "career switchers",
+    "students"
    ],
    "t": [
-    "Works over SMS",
     "Works offline",
+    "Built around a streak",
+    "Gamified with badges"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50750751"
+  },
+  {
+   "p": "Dead-simple expense tracking",
+   "a": [
+    "street vendors",
+    "freelancers",
+    "couples"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Pay what you want",
     "One screen only"
    ],
    "source": "dev.to",
