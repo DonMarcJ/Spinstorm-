@@ -1,27 +1,87 @@
 {
- "updated": "2026-12-06T14:15:13.346Z",
+ "updated": "2026-12-07T16:44:50.031Z",
  "items": [
   {
-   "p": "A plain-English guide to SQL",
+   "p": "A plain-English guide to debugging",
    "a": [
-    "bootcamp grads",
+    "career switchers",
+    "students",
+    "junior developers"
+   ],
+   "t": [
+    "Works offline",
+    "Built around a streak",
+    "One screen only"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/wrong-nebula/sculta"
+  },
+  {
+   "p": "A quick idea generator for games",
+   "a": [
+    "hobbyists",
+    "friends",
+    "artists"
+   ],
+   "t": [
+    "Has a countdown timer",
+    "Includes a mascot",
+    "Works offline"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/HKUDS/Game-Anything"
+  },
+  {
+   "p": "Everyday jobs made easier with prompting",
+   "a": [
+    "small shops",
+    "office workers",
+    "teachers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Uses a single button",
+    "Reads out loud"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/xikhar/pixelcore"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
+    "students",
+    "freelancers",
+    "office workers"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Shareable result card",
+    "Reads out loud"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+  },
+  {
+   "p": "Learn the terminal in 10 minutes a day",
+   "a": [
     "self-taught developers",
+    "junior developers",
     "career switchers"
    ],
    "t": [
     "One screen only",
-    "Has a leaderboard",
-    "Works offline"
+    "Built around a streak",
+    "Gamified with badges"
    ],
    "source": "GitHub",
-   "url": "https://github.com/wrong-nebula/forma"
+   "url": "https://github.com/vercel-labs/tui"
   },
   {
-   "p": "A plain-English guide to AI",
+   "p": "A plain-English guide to prompting",
    "a": [
-    "office workers",
-    "students",
-    "small shops"
+    "small shops",
+    "freelancers",
+    "teachers"
    ],
    "t": [
     "Uses a single button",
@@ -29,199 +89,199 @@
     "Reads out loud"
    ],
    "source": "GitHub",
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
   },
   {
-   "p": "A plain-English guide to AI tools",
+   "p": "Simple coordination for community meetups",
    "a": [
-    "small shops",
-    "teachers",
-    "freelancers"
-   ],
-   "t": [
-    "Shareable result card",
-    "Powered by a chatbot",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/ibelick/skills"
-  },
-  {
-   "p": "A daily tip for using prompting",
-   "a": [
-    "small shops",
-    "freelancers",
-    "students"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Shareable result card",
-    "Powered by a chatbot"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/NebuSec/ArtexPot"
-  },
-  {
-   "p": "A quick idea generator for photos",
-   "a": [
-    "students",
-    "artists",
-    "friends"
-   ],
-   "t": [
-    "Has a countdown timer",
-    "Includes a mascot",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/antfu/img-auto-parallax"
-  },
-  {
-   "p": "A plain-English guide to prompting",
-   "a": [
-    "teachers",
-    "freelancers",
-    "small shops"
-   ],
-   "t": [
-    "Reads out loud",
-    "Shareable result card",
-    "Powered by a chatbot"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/finiteloop/truss"
-  },
-  {
-   "p": "A daily tip for using AI",
-   "a": [
-    "freelancers",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Powered by a chatbot",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
-  },
-  {
-   "p": "A quick idea generator for games",
-   "a": [
-    "students",
-    "artists",
-    "teenagers"
-   ],
-   "t": [
-    "Includes a mascot",
-    "Uses a single button",
-    "Shareable result card"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/3kh0/portal-2"
-  },
-  {
-   "p": "Everyday jobs made easier with prompting",
-   "a": [
-    "teachers",
-    "students",
-    "office workers"
-   ],
-   "t": [
-    "Powered by a chatbot",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/xikhar/pixelcore"
-  },
-  {
-   "p": "A no-signup way to run community meetups",
-   "a": [
+    "neighbors",
     "sports clubs",
-    "classrooms",
-    "neighbors"
+    "classrooms"
    ],
    "t": [
-    "Works from a QR code",
+    "Works over SMS",
     "Shareable result card",
-    "Zero sign-up"
+    "Works from a QR code"
    ],
    "source": "dev.to",
    "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
   },
   {
-   "p": "A plain-English guide to debugging",
+   "p": "A plain-English guide to the terminal",
    "a": [
+    "self-taught developers",
     "junior developers",
-    "students",
+    "students"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Works offline",
+    "Has a leaderboard"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50785564"
+  },
+  {
+   "p": "A plain-English guide to APIs",
+   "a": [
+    "bootcamp grads",
+    "career switchers",
     "self-taught developers"
    ],
    "t": [
     "One screen only",
-    "Has a leaderboard",
-    "Works offline"
+    "Works offline",
+    "Built around a streak"
    ],
    "source": "dev.to",
    "url": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf"
   },
   {
-   "p": "Share your games in one tap",
+   "p": "A cheat-sheet app for the terminal",
    "a": [
-    "artists",
-    "hobbyists",
-    "students"
+    "students",
+    "self-taught developers",
+    "junior developers"
    ],
    "t": [
     "Works offline",
-    "Has a countdown timer",
-    "Shareable result card"
+    "Gamified with badges",
+    "Built around a streak"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50778122"
+   "source": "dev.to",
+   "url": "https://dev.to/akhourianmolkumar/apic-v2-vs-apic-studio-offline-photo-editor-vs-browser-photo-editor-10-round-honest-comparison-14pi"
   },
   {
-   "p": "A one-screen app for to-dos",
+   "p": "Learn APIs in 10 minutes a day",
+   "a": [
+    "career switchers",
+    "junior developers",
+    "self-taught developers"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Works offline",
+    "One screen only"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/akhouri-systems/apic-v2-is-now-on-linux-same-editor-16-bit-colour-managed-zero-telemetry-2png"
+  },
+  {
+   "p": "A polite nag for to-dos",
    "a": [
     "teachers",
     "freelancers",
     "new parents"
    ],
    "t": [
+    "Syncs with a calendar",
     "Sends one daily nudge",
-    "Uses a single button",
-    "Syncs with a calendar"
+    "Uses a single button"
    ],
    "source": "dev.to",
    "url": "https://dev.to/kate_astrid/from-slides-to-websites-i-gave-my-speaker-notes-a-promotion-2d23"
   },
   {
-   "p": "A weekly games challenge",
+   "p": "A daily tip for using AI",
    "a": [
-    "teenagers",
+    "freelancers",
+    "teachers",
+    "office workers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Zero sign-up",
+    "Reads out loud"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/codeswithroh/my-ai-writes-your-health-insurance-appeal-for-9-cents-then-a-second-ai-grades-its-citations-45o4"
+  },
+  {
+   "p": "A daily tip for using prompting",
+   "a": [
+    "office workers",
+    "freelancers",
+    "students"
+   ],
+   "t": [
+    "Shareable result card",
+    "Zero sign-up",
+    "Powered by a chatbot"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50792846"
+  },
+  {
+   "p": "A plain-English guide to AI",
+   "a": [
+    "office workers",
+    "small shops",
+    "teachers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Shareable result card",
+    "Reads out loud"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50789370"
+  },
+  {
+   "p": "A quick idea generator for photos",
+   "a": [
+    "students",
     "artists",
     "hobbyists"
    ],
    "t": [
-    "Works offline",
     "Uses a single button",
-    "Has a countdown timer"
+    "Includes a mascot",
+    "Works offline"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50780064"
+   "url": "https://news.ycombinator.com/item?id=50792071"
   },
   {
-   "p": "A calmer way to manage focus time",
+   "p": "Share your music in one tap",
    "a": [
-    "teachers",
-    "remote workers",
-    "students"
+    "students",
+    "friends",
+    "artists"
    ],
    "t": [
-    "One screen only",
-    "Syncs with a calendar",
+    "Works offline",
+    "Has a countdown timer",
     "Uses a single button"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/mccormick_93069724e00338c/a-video-background-remover-that-runs-entirely-in-the-browser-webgpu-webcodecs-3em0"
+  },
+  {
+   "p": "A weekly music challenge",
+   "a": [
+    "hobbyists",
+    "friends",
+    "teenagers"
+   ],
+   "t": [
+    "Works offline",
+    "Includes a mascot",
+    "Shareable result card"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/coder_b/winamp-and-spotifys-bastard-child-i-built-a-music-player-in-rust-h8l"
+  },
+  {
+   "p": "A calmer way to manage reminders",
+   "a": [
+    "freelancers",
+    "students",
+    "remote workers"
+   ],
+   "t": [
+    "Syncs with a calendar",
+    "Uses a single button",
+    "One screen only"
    ],
    "source": "dev.to",
    "url": "https://dev.to/hideyukimori/primes-a-calendar-and-a-fractal-from-an-empty-file-5-vim-spells-4cef"
