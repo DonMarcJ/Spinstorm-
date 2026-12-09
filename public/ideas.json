@@ -1,47 +1,32 @@
 {
- "updated": "2026-12-08T16:23:40.168Z",
+ "updated": "2026-12-09T18:44:39.032Z",
  "items": [
   {
-   "p": "Learn APIs in 10 minutes a day",
+   "p": "A quick idea generator for games",
    "a": [
-    "self-taught developers",
-    "bootcamp grads",
+    "artists",
+    "friends",
     "students"
    ],
    "t": [
-    "Gamified with badges",
-    "One screen only",
-    "Built around a streak"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/wrong-nebula/sculta"
-  },
-  {
-   "p": "Share your games in one tap",
-   "a": [
-    "students",
-    "teenagers",
-    "artists"
-   ],
-   "t": [
+    "Has a countdown timer",
     "Includes a mascot",
-    "Uses a single button",
-    "Shareable result card"
+    "Uses a single button"
    ],
    "source": "GitHub",
    "url": "https://github.com/HKUDS/Game-Anything"
   },
   {
-   "p": "A daily tip for using AI",
+   "p": "A daily tip for using prompting",
    "a": [
-    "students",
-    "freelancers",
-    "teachers"
+    "small shops",
+    "teachers",
+    "freelancers"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Uses a single button",
-    "Reads out loud"
+    "Shareable result card",
+    "Reads out loud",
+    "Zero sign-up"
    ],
    "source": "GitHub",
    "url": "https://github.com/xikhar/pixelcore"
@@ -49,197 +34,227 @@
   {
    "p": "A plain-English guide to AI",
    "a": [
-    "teachers",
     "small shops",
-    "office workers"
+    "office workers",
+    "students"
    ],
    "t": [
-    "Shareable result card",
+    "Zero sign-up",
     "Powered by a chatbot",
-    "Uses a single button"
+    "Reads out loud"
    ],
    "source": "GitHub",
    "url": "https://github.com/sai2fast/zword"
   },
   {
-   "p": "A no-signup way to run community meetups",
+   "p": "A plain-English guide to the terminal",
    "a": [
-    "roommates",
-    "church groups",
-    "neighbors"
+    "career switchers",
+    "students",
+    "bootcamp grads"
    ],
    "t": [
-    "Zero sign-up",
-    "Works over SMS",
-    "Opens in WhatsApp"
+    "Built around a streak",
+    "Gamified with badges",
+    "Works offline"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/vercel-labs/tui"
+  },
+  {
+   "p": "Planning community meetups without the chaos",
+   "a": [
+    "church groups",
+    "neighbors",
+    "sports clubs"
+   ],
+   "t": [
+    "Shareable result card",
+    "Opens in WhatsApp",
+    "Works over SMS"
    ],
    "source": "dev.to",
    "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
   },
   {
-   "p": "Invoicing on a single screen",
+   "p": "Dead-simple invoicing",
    "a": [
-    "students",
-    "small shops",
-    "street vendors"
+    "street vendors",
+    "couples",
+    "freelancers"
    ],
    "t": [
-    "Works over SMS",
+    "One screen only",
     "Zero sign-up",
-    "One screen only"
+    "Works offline"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50798894"
   },
   {
-   "p": "Learn Git in 10 minutes a day",
+   "p": "A cheat-sheet app for Git",
    "a": [
-    "bootcamp grads",
+    "career switchers",
     "students",
-    "career switchers"
+    "self-taught developers"
    ],
    "t": [
-    "Gamified with badges",
-    "Works offline",
-    "One screen only"
+    "Built around a streak",
+    "One screen only",
+    "Has a leaderboard"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50782864"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
+    "office workers",
+    "students",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Reads out loud",
+    "Shareable result card"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b"
+  },
+  {
+   "p": "A daily tip for using AI",
+   "a": [
+    "teachers",
+    "office workers",
+    "freelancers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Shareable result card",
+    "Zero sign-up"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50807502"
+  },
+  {
+   "p": "Learn Git in 10 minutes a day",
+   "a": [
+    "career switchers",
+    "bootcamp grads",
+    "self-taught developers"
+   ],
+   "t": [
+    "Has a leaderboard",
+    "One screen only",
+    "Works offline"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50746858"
   },
   {
-   "p": "A plain-English guide to SQL",
+   "p": "A polite nag for focus time",
    "a": [
-    "students",
-    "self-taught developers",
-    "junior developers"
-   ],
-   "t": [
-    "One screen only",
-    "Works offline",
-    "Gamified with badges"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf"
-  },
-  {
-   "p": "A polite nag for reminders",
-   "a": [
-    "students",
-    "remote workers",
-    "teachers"
+    "teachers",
+    "new parents",
+    "students"
    ],
    "t": [
     "Syncs with a calendar",
     "Uses a single button",
-    "Works offline"
+    "Sends one daily nudge"
    ],
    "source": "dev.to",
    "url": "https://dev.to/kate_astrid/from-slides-to-websites-i-gave-my-speaker-notes-a-promotion-2d23"
   },
   {
-   "p": "A daily tip for using AI tools",
+   "p": "Share your games in one tap",
    "a": [
-    "teachers",
-    "office workers",
-    "small shops"
+    "hobbyists",
+    "teenagers",
+    "friends"
    ],
    "t": [
+    "Includes a mascot",
     "Shareable result card",
-    "Uses a single button",
-    "Reads out loud"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50792846"
-  },
-  {
-   "p": "Everyday jobs made easier with AI",
-   "a": [
-    "teachers",
-    "students",
-    "office workers"
-   ],
-   "t": [
-    "Uses a single button",
-    "Reads out loud",
-    "Zero sign-up"
+    "Works offline"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/codeswithroh/my-ai-writes-your-health-insurance-appeal-for-9-cents-then-a-second-ai-grades-its-citations-45o4"
+   "url": "https://dev.to/raito777/i-built-a-flight-recorder-for-my-games-socketio-traffic-40lm"
   },
   {
    "p": "Everyday jobs made easier with AI tools",
    "a": [
-    "freelancers",
+    "office workers",
     "teachers",
-    "office workers"
-   ],
-   "t": [
-    "Reads out loud",
-    "Uses a single button",
-    "Powered by a chatbot"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50804490"
-  },
-  {
-   "p": "A cheat-sheet app for the terminal",
-   "a": [
-    "bootcamp grads",
-    "career switchers",
     "students"
    ],
    "t": [
-    "One screen only",
-    "Works offline",
-    "Has a leaderboard"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50809764"
-  },
-  {
-   "p": "A daily tip for using prompting",
-   "a": [
-    "office workers",
-    "students",
-    "teachers"
-   ],
-   "t": [
     "Shareable result card",
-    "Uses a single button",
-    "Reads out loud"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50807740"
-  },
-  {
-   "p": "A weekly music challenge",
-   "a": [
-    "teenagers",
-    "artists",
-    "friends"
-   ],
-   "t": [
-    "Shareable result card",
-    "Includes a mascot",
+    "Zero sign-up",
     "Uses a single button"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50819321"
+  },
+  {
+   "p": "A weekly games challenge",
+   "a": [
+    "students",
+    "teenagers",
+    "artists"
+   ],
+   "t": [
+    "Shareable result card",
+    "Works offline",
+    "Includes a mascot"
    ],
    "source": "dev.to",
    "url": "https://dev.to/mccormick_93069724e00338c/a-video-background-remover-that-runs-entirely-in-the-browser-webgpu-webcodecs-3em0"
   },
   {
-   "p": "A one-screen app for focus time",
+   "p": "A cheat-sheet app for debugging",
    "a": [
-    "new parents",
-    "students",
-    "remote workers"
+    "career switchers",
+    "junior developers",
+    "self-taught developers"
    ],
    "t": [
-    "Uses a single button",
     "One screen only",
-    "Works offline"
+    "Has a leaderboard",
+    "Built around a streak"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50823745"
+  },
+  {
+   "p": "A one-screen app for reminders",
+   "a": [
+    "remote workers",
+    "freelancers",
+    "students"
+   ],
+   "t": [
+    "Works offline",
+    "Uses a single button",
+    "Syncs with a calendar"
    ],
    "source": "dev.to",
    "url": "https://dev.to/hideyukimori/primes-a-calendar-and-a-fractal-from-an-empty-file-5-vim-spells-4cef"
+  },
+  {
+   "p": "Share your music in one tap",
+   "a": [
+    "hobbyists",
+    "students",
+    "friends"
+   ],
+   "t": [
+    "Works offline",
+    "Uses a single button",
+    "Shareable result card"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/coder_b/winamp-and-spotifys-bastard-child-i-built-a-music-player-in-rust-h8l"
   }
  ]
 }
