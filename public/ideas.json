@@ -1,45 +1,60 @@
 {
- "updated": "2026-12-13T19:47:21.413Z",
+ "updated": "2026-12-14T22:06:37.591Z",
  "items": [
   {
-   "p": "A daily tip for using AI",
+   "p": "A plain-English guide to AI",
    "a": [
-    "teachers",
     "students",
+    "freelancers",
     "small shops"
    ],
    "t": [
-    "Zero sign-up",
     "Uses a single button",
+    "Shareable result card",
     "Reads out loud"
    ],
    "source": "GitHub",
-   "url": "https://github.com/sai2fast/zword"
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
   {
-   "p": "A cheat-sheet app for debugging",
+   "p": "A plain-English guide to SQL",
    "a": [
+    "junior developers",
     "bootcamp grads",
-    "career switchers",
-    "self-taught developers"
+    "students"
    ],
    "t": [
-    "One screen only",
     "Gamified with badges",
+    "One screen only",
     "Has a leaderboard"
    ],
    "source": "GitHub",
    "url": "https://github.com/anomalyco/blood"
   },
   {
-   "p": "A plain-English guide to AI",
+   "p": "Study habits, made social",
    "a": [
-    "teachers",
+    "immigrants",
+    "students",
+    "job seekers"
+   ],
+   "t": [
+    "Has a leaderboard",
+    "Reads out loud",
+    "Works offline"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/petergpt/cpp-3d-styles"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
     "freelancers",
+    "small shops",
     "students"
    ],
    "t": [
-    "Zero sign-up",
+    "Shareable result card",
     "Reads out loud",
     "Powered by a chatbot"
    ],
@@ -47,41 +62,11 @@
    "url": "https://github.com/erkamyaman/sleepytoken"
   },
   {
-   "p": "Bite-sized study habits on your phone",
-   "a": [
-    "teachers",
-    "travelers",
-    "immigrants"
-   ],
-   "t": [
-    "Daily five-minute limit",
-    "Has a leaderboard",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/petergpt/cpp-3d-styles"
-  },
-  {
    "p": "Share your games in one tap",
    "a": [
-    "friends",
-    "artists",
-    "hobbyists"
-   ],
-   "t": [
-    "Shareable result card",
-    "Includes a mascot",
-    "Uses a single button"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50838363"
-  },
-  {
-   "p": "Share your writing in one tap",
-   "a": [
-    "hobbyists",
     "students",
-    "teenagers"
+    "teenagers",
+    "friends"
    ],
    "t": [
     "Shareable result card",
@@ -89,112 +74,112 @@
     "Has a countdown timer"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50868134"
+   "url": "https://news.ycombinator.com/item?id=50854572"
+  },
+  {
+   "p": "Bite-sized languages on your phone",
+   "a": [
+    "teachers",
+    "job seekers",
+    "students"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Daily five-minute limit",
+    "Reads out loud"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50891170"
   },
   {
    "p": "A plain-English guide to the terminal",
    "a": [
-    "students",
     "junior developers",
-    "bootcamp grads"
+    "students",
+    "self-taught developers"
    ],
    "t": [
-    "Works offline",
-    "One screen only",
-    "Built around a streak"
+    "Has a leaderboard",
+    "Gamified with badges",
+    "One screen only"
    ],
    "source": "dev.to",
    "url": "https://dev.to/startupcafe/i-loved-colima-i-hated-my-5-terminal-tabs-so-i-built-a-free-mac-app-for-it-fkg"
   },
   {
-   "p": "A quick idea generator for music",
+   "p": "A cheat-sheet app for SQL",
    "a": [
-    "teenagers",
-    "friends",
-    "artists"
-   ],
-   "t": [
-    "Works offline",
-    "Includes a mascot",
-    "Shareable result card"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50877124"
-  },
-  {
-   "p": "A quick idea generator for games",
-   "a": [
-    "students",
-    "hobbyists",
-    "teenagers"
-   ],
-   "t": [
-    "Uses a single button",
-    "Has a countdown timer",
-    "Works offline"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/raito777/i-built-a-flight-recorder-for-my-games-socketio-traffic-40lm"
-  },
-  {
-   "p": "A weekly games challenge",
-   "a": [
-    "students",
-    "friends",
-    "teenagers"
-   ],
-   "t": [
-    "Has a countdown timer",
-    "Includes a mascot",
-    "Shareable result card"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50877474"
-  },
-  {
-   "p": "Learn SQL in 10 minutes a day",
-   "a": [
-    "career switchers",
     "junior developers",
-    "self-taught developers"
+    "career switchers",
+    "students"
    ],
    "t": [
-    "Built around a streak",
     "Has a leaderboard",
-    "Gamified with badges"
+    "One screen only",
+    "Built around a streak"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50876542"
+   "url": "https://news.ycombinator.com/item?id=50889315"
   },
   {
-   "p": "A quick idea generator for drawing",
+   "p": "A plain-English guide to prompting",
    "a": [
-    "teenagers",
-    "artists",
-    "friends"
-   ],
-   "t": [
-    "Shareable result card",
-    "Uses a single button",
-    "Includes a mascot"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50876446"
-  },
-  {
-   "p": "Everyday jobs made easier with AI",
-   "a": [
-    "office workers",
-    "freelancers",
-    "teachers"
+    "teachers",
+    "students",
+    "small shops"
    ],
    "t": [
     "Powered by a chatbot",
-    "Uses a single button",
+    "Shareable result card",
     "Zero sign-up"
    ],
+   "source": "dev.to",
+   "url": "https://dev.to/0xnairb/i-stopped-trusting-my-coding-agents-done-and-deleted-3-months-of-eval-code-after-measuring-why-5efg"
+  },
+  {
+   "p": "Learn APIs in 10 minutes a day",
+   "a": [
+    "bootcamp grads",
+    "self-taught developers",
+    "career switchers"
+   ],
+   "t": [
+    "Built around a streak",
+    "One screen only",
+    "Gamified with badges"
+   ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50879890"
+   "url": "https://news.ycombinator.com/item?id=50897252"
+  },
+  {
+   "p": "A daily tip for using prompting",
+   "a": [
+    "freelancers",
+    "teachers",
+    "small shops"
+   ],
+   "t": [
+    "Uses a single button",
+    "Reads out loud",
+    "Shareable result card"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50896701"
+  },
+  {
+   "p": "A daily tip for using AI",
+   "a": [
+    "students",
+    "office workers",
+    "teachers"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Shareable result card",
+    "Reads out loud"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2"
   }
  ]
 }
