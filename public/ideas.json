@@ -1,45 +1,30 @@
 {
- "updated": "2026-12-16T15:51:49.260Z",
+ "updated": "2026-12-17T11:30:14.711Z",
  "items": [
   {
-   "p": "A daily tip for using prompting",
+   "p": "Everyday jobs made easier with AI tools",
    "a": [
+    "office workers",
     "teachers",
-    "freelancers",
     "small shops"
    ],
    "t": [
+    "Zero sign-up",
     "Shareable result card",
-    "Reads out loud",
-    "Zero sign-up"
+    "Powered by a chatbot"
    ],
    "source": "GitHub",
    "url": "https://github.com/walidboulanouar/freefall"
   },
   {
-   "p": "A daily tip for using AI",
+   "p": "A plain-English guide to the terminal",
    "a": [
-    "teachers",
-    "small shops",
-    "office workers"
-   ],
-   "t": [
-    "Uses a single button",
-    "Powered by a chatbot",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-  },
-  {
-   "p": "A cheat-sheet app for Git",
-   "a": [
-    "career switchers",
     "self-taught developers",
-    "students"
+    "students",
+    "bootcamp grads"
    ],
    "t": [
-    "One screen only",
+    "Built around a streak",
     "Gamified with badges",
     "Works offline"
    ],
@@ -47,56 +32,26 @@
    "url": "https://github.com/anomalyco/blood"
   },
   {
-   "p": "A study buddy for study habits",
+   "p": "Study habits, made social",
    "a": [
-    "travelers",
-    "job seekers",
-    "immigrants"
+    "students",
+    "teachers",
+    "travelers"
    ],
    "t": [
-    "Reads out loud",
-    "Daily five-minute limit",
+    "Gamified with badges",
+    "Has a leaderboard",
     "Works offline"
    ],
    "source": "GitHub",
    "url": "https://github.com/petergpt/cpp-3d-styles"
   },
   {
-   "p": "A plain-English guide to AI",
+   "p": "Learn Git in 10 minutes a day",
    "a": [
-    "small shops",
-    "freelancers",
-    "office workers"
-   ],
-   "t": [
-    "Reads out loud",
-    "Powered by a chatbot",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/future-agi/omega"
-  },
-  {
-   "p": "Everyday jobs made easier with prompting",
-   "a": [
-    "teachers",
-    "small shops",
-    "freelancers"
-   ],
-   "t": [
-    "Uses a single button",
-    "Reads out loud",
-    "Shareable result card"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/zhenbai123/GPT-code-video-skills"
-  },
-  {
-   "p": "Learn the terminal in 10 minutes a day",
-   "a": [
+    "self-taught developers",
     "career switchers",
-    "bootcamp grads",
-    "students"
+    "bootcamp grads"
    ],
    "t": [
     "One screen only",
@@ -104,112 +59,127 @@
     "Gamified with badges"
    ],
    "source": "GitHub",
-   "url": "https://github.com/11charts/11charts-app"
+   "url": "https://github.com/azakhary/humanoit"
   },
   {
-   "p": "Share your games in one tap",
+   "p": "A daily tip for using prompting",
    "a": [
-    "teenagers",
-    "hobbyists",
-    "artists"
+    "small shops",
+    "freelancers",
+    "office workers"
    ],
    "t": [
-    "Includes a mascot",
-    "Uses a single button",
-    "Has a countdown timer"
+    "Zero sign-up",
+    "Reads out loud",
+    "Powered by a chatbot"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50854572"
+   "source": "GitHub",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
   {
-   "p": "Share your writing in one tap",
+   "p": "A daily tip for using AI",
    "a": [
-    "teenagers",
-    "artists",
-    "students"
+    "students",
+    "office workers",
+    "freelancers"
    ],
    "t": [
-    "Includes a mascot",
-    "Has a countdown timer",
+    "Shareable result card",
+    "Powered by a chatbot",
     "Uses a single button"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50868134"
-  },
-  {
-   "p": "A study buddy for languages",
-   "a": [
-    "job seekers",
-    "travelers",
-    "students"
-   ],
-   "t": [
-    "Daily five-minute limit",
-    "Gamified with badges",
-    "Reads out loud"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50891170"
-  },
-  {
-   "p": "A cheat-sheet app for the terminal",
-   "a": [
-    "students",
-    "junior developers",
-    "self-taught developers"
-   ],
-   "t": [
-    "One screen only",
-    "Gamified with badges",
-    "Built around a streak"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/startupcafe/i-loved-colima-i-hated-my-5-terminal-tabs-so-i-built-a-free-mac-app-for-it-fkg"
-  },
-  {
-   "p": "Share your music in one tap",
-   "a": [
-    "teenagers",
-    "students",
-    "friends"
-   ],
-   "t": [
-    "Uses a single button",
-    "Works offline",
-    "Includes a mascot"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50907698"
+   "url": "https://news.ycombinator.com/item?id=50927560"
   },
   {
    "p": "Everyday jobs made easier with AI",
    "a": [
     "small shops",
-    "students",
+    "teachers",
     "freelancers"
    ],
    "t": [
+    "Zero sign-up",
     "Reads out loud",
+    "Shareable result card"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50914919"
+  },
+  {
+   "p": "A calmer way to manage your schedule",
+   "a": [
+    "remote workers",
+    "students",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Works offline",
+    "One screen only"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8"
+  },
+  {
+   "p": "A one-screen app for your schedule",
+   "a": [
+    "new parents",
+    "freelancers",
+    "remote workers"
+   ],
+   "t": [
+    "Works offline",
+    "Syncs with a calendar",
+    "One screen only"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502"
+  },
+  {
+   "p": "Everyday jobs made easier with prompting",
+   "a": [
+    "office workers",
+    "freelancers",
+    "students"
+   ],
+   "t": [
+    "Uses a single button",
     "Shareable result card",
     "Zero sign-up"
    ],
-   "source": "dev.to",
-   "url": "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50927116"
   },
   {
-   "p": "A weekly music challenge",
+   "p": "A cheat-sheet app for the terminal",
    "a": [
-    "hobbyists",
-    "students",
-    "teenagers"
+    "bootcamp grads",
+    "junior developers",
+    "students"
    ],
    "t": [
+    "Gamified with badges",
+    "One screen only",
+    "Works offline"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do"
+  },
+  {
+   "p": "A plain-English guide to AI",
+   "a": [
+    "small shops",
+    "freelancers",
+    "teachers"
+   ],
+   "t": [
+    "Powered by a chatbot",
     "Shareable result card",
-    "Works offline",
     "Uses a single button"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50916740"
+   "source": "dev.to",
+   "url": "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k"
   }
  ]
 }
