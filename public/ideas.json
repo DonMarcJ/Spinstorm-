@@ -1,42 +1,57 @@
 {
- "updated": "2026-12-19T10:31:34.352Z",
+ "updated": "2026-12-20T10:39:08.037Z",
  "items": [
   {
    "p": "Everyday jobs made easier with AI tools",
    "a": [
+    "small shops",
     "teachers",
-    "students",
     "freelancers"
    ],
    "t": [
     "Reads out loud",
-    "Uses a single button",
-    "Powered by a chatbot"
+    "Zero sign-up",
+    "Shareable result card"
    ],
    "source": "GitHub",
    "url": "https://github.com/walidboulanouar/freefall"
   },
   {
-   "p": "Learn debugging in 10 minutes a day",
+   "p": "Learn APIs in 10 minutes a day",
    "a": [
+    "junior developers",
     "students",
-    "career switchers",
     "self-taught developers"
    ],
    "t": [
+    "Has a leaderboard",
     "Gamified with badges",
-    "One screen only",
-    "Has a leaderboard"
+    "Works offline"
    ],
    "source": "GitHub",
    "url": "https://github.com/azakhary/humanoit"
   },
   {
-   "p": "A plain-English guide to prompting",
+   "p": "A plain-English guide to AI",
+   "a": [
+    "teachers",
+    "freelancers",
+    "small shops"
+   ],
+   "t": [
+    "Shareable result card",
+    "Uses a single button",
+    "Zero sign-up"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/Bndrwe/bob"
+  },
+  {
+   "p": "A plain-English guide to AI tools",
    "a": [
     "students",
-    "teachers",
-    "freelancers"
+    "office workers",
+    "small shops"
    ],
    "t": [
     "Reads out loud",
@@ -47,31 +62,31 @@
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
   },
   {
-   "p": "A daily tip for using prompting",
+   "p": "A daily tip for using AI tools",
    "a": [
     "students",
-    "freelancers",
+    "office workers",
     "small shops"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Reads out loud",
-    "Zero sign-up"
+    "Zero sign-up",
+    "Shareable result card",
+    "Uses a single button"
    ],
    "source": "GitHub",
    "url": "https://github.com/TiElixir/blender-anything"
   },
   {
-   "p": "A plain-English guide to AI",
+   "p": "A plain-English guide to prompting",
    "a": [
-    "office workers",
-    "freelancers",
-    "teachers"
+    "teachers",
+    "students",
+    "small shops"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Zero sign-up",
-    "Reads out loud"
+    "Shareable result card",
+    "Reads out loud",
+    "Powered by a chatbot"
    ],
    "source": "GitHub",
    "url": "https://github.com/xzx34/PaperDraw"
@@ -79,117 +94,87 @@
   {
    "p": "A daily tip for using AI",
    "a": [
+    "small shops",
     "teachers",
-    "office workers",
-    "freelancers"
+    "students"
    ],
    "t": [
-    "Reads out loud",
+    "Uses a single button",
     "Powered by a chatbot",
-    "Shareable result card"
+    "Reads out loud"
    ],
    "source": "GitHub",
    "url": "https://github.com/huizhi-ai/AI-IAM"
   },
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "A calmer way to manage reminders",
    "a": [
-    "students",
-    "small shops",
-    "office workers"
+    "teachers",
+    "new parents",
+    "students"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d"
-  },
-  {
-   "p": "A one-screen app for reminders",
-   "a": [
-    "students",
-    "freelancers",
-    "remote workers"
-   ],
-   "t": [
+    "Uses a single button",
     "Works offline",
-    "Sends one daily nudge",
     "Syncs with a calendar"
    ],
    "source": "dev.to",
    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8"
   },
   {
-   "p": "A plain-English guide to SQL",
+   "p": "A weekly games challenge",
    "a": [
-    "bootcamp grads",
-    "self-taught developers",
-    "junior developers"
+    "students",
+    "hobbyists",
+    "teenagers"
    ],
    "t": [
-    "Has a leaderboard",
-    "Gamified with badges",
-    "One screen only"
+    "Includes a mascot",
+    "Has a countdown timer",
+    "Shareable result card"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50944071"
+   "url": "https://news.ycombinator.com/item?id=50963595"
   },
   {
-   "p": "A cheat-sheet app for debugging",
+   "p": "A quick idea generator for games",
    "a": [
-    "bootcamp grads",
-    "career switchers",
-    "self-taught developers"
+    "students",
+    "artists",
+    "friends"
    ],
    "t": [
-    "One screen only",
-    "Built around a streak",
-    "Has a leaderboard"
+    "Includes a mascot",
+    "Works offline",
+    "Shareable result card"
    ],
-   "source": "dev.to",
-   "url": "https://dev.to/codeswithroh/i-built-a-vault-so-my-ai-agent-cant-see-my-api-keys-then-one-sdk-call-read-a-key-back-out-7m4"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50972852"
   },
   {
    "p": "A plain-English guide to the terminal",
    "a": [
-    "junior developers",
     "career switchers",
-    "bootcamp grads"
+    "bootcamp grads",
+    "students"
    ],
    "t": [
-    "Works offline",
-    "Has a leaderboard",
-    "Gamified with badges"
+    "One screen only",
+    "Gamified with badges",
+    "Has a leaderboard"
    ],
    "source": "dev.to",
    "url": "https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do"
   },
   {
-   "p": "Share your drawing in one tap",
+   "p": "A one-screen app for to-dos",
    "a": [
-    "students",
-    "friends",
-    "artists"
-   ],
-   "t": [
-    "Works offline",
-    "Includes a mascot",
-    "Shareable result card"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50954255"
-  },
-  {
-   "p": "A polite nag for to-dos",
-   "a": [
-    "teachers",
     "freelancers",
-    "students"
+    "students",
+    "new parents"
    ],
    "t": [
-    "Works offline",
+    "Sends one daily nudge",
     "Syncs with a calendar",
     "One screen only"
    ],
@@ -197,31 +182,16 @@
    "url": "https://dev.to/basteez/bonooru-devlog-6-the-song-reaches-the-switch-almost-every-note-3d2h"
   },
   {
-   "p": "Learn the terminal in 10 minutes a day",
+   "p": "A tiny tracker for sleep you'll actually use",
    "a": [
-    "self-taught developers",
-    "students",
-    "career switchers"
-   ],
-   "t": [
-    "Built around a streak",
-    "One screen only",
-    "Gamified with badges"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50958671"
-  },
-  {
-   "p": "A kinder way to keep up with sleep",
-   "a": [
+    "beginners",
     "office workers",
-    "new parents",
-    "night-shift workers"
+    "new parents"
    ],
    "t": [
     "Includes a mascot",
-    "Runs on a smartwatch",
-    "Sends one daily nudge"
+    "Sends one daily nudge",
+    "Uses a single button"
    ],
    "source": "dev.to",
    "url": "https://dev.to/anwar_nairi/vex-the-programming-language-for-humans-that-like-to-sleep-at-night-1fi4"
