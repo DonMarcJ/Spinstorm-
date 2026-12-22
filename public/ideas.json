@@ -1,61 +1,16 @@
 {
- "updated": "2026-12-21T12:45:03.092Z",
+ "updated": "2026-12-22T12:29:00.392Z",
  "items": [
-  {
-   "p": "Everyday jobs made easier with prompting",
-   "a": [
-    "office workers",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Shareable result card",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/walidboulanouar/freefall"
-  },
-  {
-   "p": "A plain-English guide to APIs",
-   "a": [
-    "students",
-    "career switchers",
-    "junior developers"
-   ],
-   "t": [
-    "Works offline",
-    "Has a leaderboard",
-    "One screen only"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/azakhary/humanoit"
-  },
   {
    "p": "A plain-English guide to AI",
    "a": [
-    "students",
     "teachers",
-    "office workers"
+    "small shops",
+    "freelancers"
    ],
    "t": [
     "Powered by a chatbot",
-    "Uses a single button",
-    "Zero sign-up"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/Bndrwe/bob"
-  },
-  {
-   "p": "A daily tip for using AI",
-   "a": [
-    "office workers",
-    "students",
-    "small shops"
-   ],
-   "t": [
     "Reads out loud",
-    "Shareable result card",
     "Uses a single button"
    ],
    "source": "GitHub",
@@ -64,29 +19,74 @@
   {
    "p": "A daily tip for using prompting",
    "a": [
-    "freelancers",
-    "teachers",
+    "office workers",
+    "small shops",
     "students"
    ],
    "t": [
-    "Shareable result card",
     "Powered by a chatbot",
+    "Zero sign-up",
     "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+  },
+  {
+   "p": "Everyday jobs made easier with prompting",
+   "a": [
+    "small shops",
+    "students",
+    "freelancers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Uses a single button",
+    "Shareable result card"
    ],
    "source": "GitHub",
    "url": "https://github.com/xzx34/PaperDraw"
   },
   {
-   "p": "A polite nag for your schedule",
+   "p": "A daily tip for using AI",
    "a": [
-    "students",
-    "new parents",
-    "freelancers"
+    "office workers",
+    "freelancers",
+    "teachers"
    ],
    "t": [
-    "Syncs with a calendar",
-    "Works offline",
+    "Powered by a chatbot",
+    "Reads out loud",
     "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/huizhi-ai/AI-IAM"
+  },
+  {
+   "p": "Planning group events without the chaos",
+   "a": [
+    "classrooms",
+    "sports clubs",
+    "church groups"
+   ],
+   "t": [
+    "Works over SMS",
+    "Zero sign-up",
+    "Opens in WhatsApp"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94"
+  },
+  {
+   "p": "A calmer way to manage reminders",
+   "a": [
+    "students",
+    "remote workers",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Works offline",
+    "Syncs with a calendar"
    ],
    "source": "dev.to",
    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8"
@@ -95,61 +95,61 @@
    "p": "A cheat-sheet app for debugging",
    "a": [
     "students",
-    "bootcamp grads",
-    "career switchers"
+    "career switchers",
+    "self-taught developers"
    ],
    "t": [
-    "One screen only",
+    "Gamified with badges",
+    "Built around a streak",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51003559"
+  },
+  {
+   "p": "A cheat-sheet app for SQL",
+   "a": [
+    "students",
+    "bootcamp grads",
+    "self-taught developers"
+   ],
+   "t": [
     "Works offline",
-    "Gamified with badges"
+    "Gamified with badges",
+    "One screen only"
    ],
    "source": "dev.to",
    "url": "https://dev.to/codeswithroh/i-built-a-vault-so-my-ai-agent-cant-see-my-api-keys-then-one-sdk-call-read-a-key-back-out-7m4"
   },
   {
-   "p": "Learn the terminal in 10 minutes a day",
+   "p": "A calmer way to manage focus time",
    "a": [
-    "self-taught developers",
-    "bootcamp grads",
-    "junior developers"
-   ],
-   "t": [
-    "One screen only",
-    "Works offline",
-    "Has a leaderboard"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do"
-  },
-  {
-   "p": "Bite-sized study habits on your phone",
-   "a": [
-    "immigrants",
-    "job seekers",
-    "teachers"
-   ],
-   "t": [
-    "Has a leaderboard",
-    "Works offline",
-    "Gamified with badges"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50984030"
-  },
-  {
-   "p": "A one-screen app for focus time",
-   "a": [
-    "freelancers",
     "teachers",
-    "new parents"
+    "new parents",
+    "students"
    ],
    "t": [
-    "Sends one daily nudge",
-    "One screen only",
-    "Works offline"
+    "Syncs with a calendar",
+    "Works offline",
+    "Sends one daily nudge"
    ],
    "source": "dev.to",
    "url": "https://dev.to/basteez/bonooru-devlog-6-the-song-reaches-the-switch-almost-every-note-3d2h"
+  },
+  {
+   "p": "Share your drawing in one tap",
+   "a": [
+    "artists",
+    "hobbyists",
+    "friends"
+   ],
+   "t": [
+    "Shareable result card",
+    "Includes a mascot",
+    "Uses a single button"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/rfoel/every-exercise-in-my-training-app-is-a-3d-mannequin-none-is-a-video-b37"
   },
   {
    "p": "A quick idea generator for games",
@@ -159,53 +159,38 @@
     "friends"
    ],
    "t": [
-    "Shareable result card",
     "Works offline",
-    "Has a countdown timer"
+    "Shareable result card",
+    "Includes a mascot"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50989471"
+   "url": "https://news.ycombinator.com/item?id=51005463"
   },
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "A quick idea generator for music",
    "a": [
     "students",
-    "small shops",
-    "freelancers"
-   ],
-   "t": [
-    "Reads out loud",
-    "Powered by a chatbot",
-    "Uses a single button"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50985318"
-  },
-  {
-   "p": "A weekly music challenge",
-   "a": [
-    "hobbyists",
-    "artists",
+    "teenagers",
     "friends"
    ],
    "t": [
-    "Works offline",
+    "Uses a single button",
     "Includes a mascot",
-    "Has a countdown timer"
+    "Works offline"
    ],
    "source": "dev.to",
    "url": "https://dev.to/killer_scofield_d2f41df11/5-gotchas-shipping-a-web-music-studio-with-googles-lyria-4-api-on-cloudflare-workers-k6a"
   },
   {
-   "p": "A 10-second daily check-in for sleep",
+   "p": "A tiny tracker for sleep you'll actually use",
    "a": [
-    "retirees",
-    "office workers",
-    "night-shift workers"
+    "night-shift workers",
+    "beginners",
+    "office workers"
    ],
    "t": [
-    "Sends one daily nudge",
     "Runs on a smartwatch",
+    "Uses a single button",
     "Built around a streak"
    ],
    "source": "dev.to",
