@@ -1,200 +1,230 @@
 {
- "updated": "2026-12-23T12:03:22.543Z",
+ "updated": "2026-12-24T12:12:39.811Z",
  "items": [
   {
-   "p": "A plain-English guide to AI",
+   "p": "A quick idea generator for photos",
    "a": [
-    "small shops",
-    "students",
-    "office workers"
+    "artists",
+    "teenagers",
+    "students"
    ],
    "t": [
+    "Includes a mascot",
+    "Uses a single button",
+    "Has a countdown timer"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/21ar/open-ui"
+  },
+  {
+   "p": "A daily tip for using AI",
+   "a": [
+    "freelancers",
+    "office workers",
+    "small shops"
+   ],
+   "t": [
+    "Zero sign-up",
     "Powered by a chatbot",
-    "Shareable result card",
     "Reads out loud"
    ],
    "source": "GitHub",
    "url": "https://github.com/Bndrwe/bob"
   },
   {
-   "p": "A weekly writing challenge",
+   "p": "A plain-English guide to the terminal",
    "a": [
-    "teenagers",
-    "students",
-    "artists"
-   ],
-   "t": [
-    "Works offline",
-    "Has a countdown timer",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/21ar/open-ui"
-  },
-  {
-   "p": "A plain-English guide to Git",
-   "a": [
-    "students",
-    "self-taught developers",
-    "bootcamp grads"
+    "career switchers",
+    "junior developers",
+    "students"
    ],
    "t": [
     "Built around a streak",
-    "Has a leaderboard",
-    "Works offline"
+    "One screen only",
+    "Gamified with badges"
    ],
    "source": "GitHub",
    "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1"
   },
   {
-   "p": "Planning group events without the chaos",
+   "p": "A plain-English guide to AI",
    "a": [
-    "neighbors",
-    "roommates",
-    "church groups"
+    "teachers",
+    "office workers",
+    "students"
    ],
    "t": [
-    "Opens in WhatsApp",
     "Shareable result card",
-    "Works over SMS"
+    "Powered by a chatbot",
+    "Zero sign-up"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51026332"
+  },
+  {
+   "p": "A no-signup way to run group events",
+   "a": [
+    "classrooms",
+    "church groups",
+    "neighbors"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Shareable result card",
+    "Opens in WhatsApp"
    ],
    "source": "dev.to",
    "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94"
   },
   {
-   "p": "A polite nag for focus time",
+   "p": "Simple coordination for group events",
    "a": [
-    "freelancers",
-    "new parents",
-    "remote workers"
+    "neighbors",
+    "classrooms",
+    "roommates"
    ],
    "t": [
-    "One screen only",
-    "Works offline",
-    "Sends one daily nudge"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51006898"
-  },
-  {
-   "p": "A no-signup way to run team polls",
-   "a": [
-    "sports clubs",
-    "church groups",
-    "neighbors"
-   ],
-   "t": [
+    "Zero sign-up",
     "Opens in WhatsApp",
-    "Works over SMS",
-    "Works from a QR code"
+    "Shareable result card"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51010129"
   },
   {
-   "p": "A one-screen app for your schedule",
+   "p": "A polite nag for to-dos",
    "a": [
-    "remote workers",
-    "freelancers",
-    "students"
+    "new parents",
+    "students",
+    "teachers"
    ],
    "t": [
-    "Works offline",
     "Syncs with a calendar",
-    "Sends one daily nudge"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8"
-  },
-  {
-   "p": "A plain-English guide to SQL",
-   "a": [
-    "self-taught developers",
-    "junior developers",
-    "students"
-   ],
-   "t": [
     "Works offline",
-    "Has a leaderboard",
     "One screen only"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/codeswithroh/i-built-a-vault-so-my-ai-agent-cant-see-my-api-keys-then-one-sdk-call-read-a-key-back-out-7m4"
+   "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1"
   },
   {
-   "p": "A one-screen app for to-dos",
-   "a": [
-    "teachers",
-    "remote workers",
-    "freelancers"
-   ],
-   "t": [
-    "Sends one daily nudge",
-    "One screen only",
-    "Works offline"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50935411"
-  },
-  {
-   "p": "Everyday jobs made easier with prompting",
+   "p": "A one-screen app for focus time",
    "a": [
     "freelancers",
     "teachers",
-    "small shops"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Shareable result card",
-    "Powered by a chatbot"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/nezhinsky/four-agents-froze-my-macbook-with-their-test-suites-so-i-wrote-a-queue-in-rust-1fcb"
-  },
-  {
-   "p": "Share your games in one tap",
-   "a": [
-    "artists",
-    "friends",
     "students"
    ],
    "t": [
+    "Sends one daily nudge",
+    "Syncs with a calendar",
+    "One screen only"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/basteez/bonooru-devlog-6-the-song-reaches-the-switch-almost-every-note-3d2h"
+  },
+  {
+   "p": "A quick idea generator for writing",
+   "a": [
+    "hobbyists",
+    "artists",
+    "friends"
+   ],
+   "t": [
     "Uses a single button",
-    "Includes a mascot",
-    "Shareable result card"
+    "Works offline",
+    "Has a countdown timer"
    ],
    "source": "dev.to",
    "url": "https://dev.to/rfoel/every-exercise-in-my-training-app-is-a-3d-mannequin-none-is-a-video-b37"
   },
   {
-   "p": "Share your music in one tap",
+   "p": "Everyday jobs made easier with AI",
    "a": [
-    "friends",
-    "students",
-    "teenagers"
+    "office workers",
+    "teachers",
+    "freelancers"
    ],
    "t": [
-    "Has a countdown timer",
-    "Includes a mascot",
-    "Shareable result card"
+    "Shareable result card",
+    "Uses a single button",
+    "Reads out loud"
    ],
-   "source": "dev.to",
-   "url": "https://dev.to/killer_scofield_d2f41df11/5-gotchas-shipping-a-web-music-studio-with-googles-lyria-4-api-on-cloudflare-workers-k6a"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51036380"
   },
   {
-   "p": "A tiny tracker for sleep you'll actually use",
+   "p": "A plain-English guide to AI tools",
    "a": [
-    "retirees",
-    "night-shift workers",
-    "office workers"
+    "teachers",
+    "students",
+    "small shops"
    ],
    "t": [
-    "Runs on a smartwatch",
+    "Shareable result card",
+    "Reads out loud",
+    "Uses a single button"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51035792"
+  },
+  {
+   "p": "A plain-English guide to prompting",
+   "a": [
+    "small shops",
+    "students",
+    "freelancers"
+   ],
+   "t": [
+    "Reads out loud",
+    "Uses a single button",
+    "Shareable result card"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51035112"
+  },
+  {
+   "p": "A calmer way to manage focus time",
+   "a": [
+    "teachers",
+    "freelancers",
+    "new parents"
+   ],
+   "t": [
+    "Works offline",
+    "Uses a single button",
+    "One screen only"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51035703"
+  },
+  {
+   "p": "A cheat-sheet app for the terminal",
+   "a": [
+    "self-taught developers",
+    "bootcamp grads",
+    "career switchers"
+   ],
+   "t": [
+    "Has a leaderboard",
+    "Built around a streak",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51033528"
+  },
+  {
+   "p": "Share your photos in one tap",
+   "a": [
+    "teenagers",
+    "hobbyists",
+    "friends"
+   ],
+   "t": [
     "Includes a mascot",
-    "Sends one daily nudge"
+    "Uses a single button",
+    "Has a countdown timer"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/anwar_nairi/vex-the-programming-language-for-humans-that-like-to-sleep-at-night-1fi4"
+   "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
   }
  ]
 }
