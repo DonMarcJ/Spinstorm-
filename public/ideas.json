@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T12:12:39.811Z",
+ "updated": "2026-12-25T11:59:23.230Z",
  "items": [
   {
-   "p": "A quick idea generator for photos",
+   "p": "A weekly photos challenge",
    "a": [
-    "artists",
-    "teenagers",
-    "students"
+    "hobbyists",
+    "friends",
+    "teenagers"
    ],
    "t": [
-    "Includes a mascot",
-    "Uses a single button",
-    "Has a countdown timer"
+    "Works offline",
+    "Shareable result card",
+    "Uses a single button"
    ],
    "source": "GitHub",
    "url": "https://github.com/21ar/open-ui"
@@ -19,32 +19,62 @@
   {
    "p": "A daily tip for using AI",
    "a": [
-    "freelancers",
-    "office workers",
-    "small shops"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Powered by a chatbot",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/Bndrwe/bob"
-  },
-  {
-   "p": "A plain-English guide to the terminal",
-   "a": [
-    "career switchers",
-    "junior developers",
+    "teachers",
+    "small shops",
     "students"
    ],
    "t": [
-    "Built around a streak",
-    "One screen only",
-    "Gamified with badges"
+    "Zero sign-up",
+    "Uses a single button",
+    "Powered by a chatbot"
    ],
    "source": "GitHub",
-   "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1"
+   "url": "https://github.com/yetone/alma"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
+    "freelancers",
+    "office workers",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Reads out loud",
+    "Shareable result card"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/khang99kl/ai-pentest"
+  },
+  {
+   "p": "A friendlier way to handle budgeting",
+   "a": [
+    "freelancers",
+    "couples",
+    "street vendors"
+   ],
+   "t": [
+    "One screen only",
+    "Zero sign-up",
+    "Pay what you want"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/adaptyteam/paywall-expert"
+  },
+  {
+   "p": "Everyday jobs made easier with AI tools",
+   "a": [
+    "small shops",
+    "office workers",
+    "freelancers"
+   ],
+   "t": [
+    "Zero sign-up",
+    "Shareable result card",
+    "Powered by a chatbot"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/erfanzar/inferrax"
   },
   {
    "p": "A plain-English guide to AI",
@@ -54,177 +84,147 @@
     "students"
    ],
    "t": [
+    "Zero sign-up",
     "Shareable result card",
-    "Powered by a chatbot",
-    "Zero sign-up"
+    "Powered by a chatbot"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51026332"
+   "source": "GitHub",
+   "url": "https://github.com/context-dot-dev/slopsans"
   },
   {
    "p": "A no-signup way to run group events",
    "a": [
-    "classrooms",
-    "church groups",
-    "neighbors"
+    "sports clubs",
+    "neighbors",
+    "roommates"
    ],
    "t": [
-    "Zero sign-up",
-    "Shareable result card",
+    "Works from a QR code",
+    "Works over SMS",
     "Opens in WhatsApp"
    ],
    "source": "dev.to",
    "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94"
   },
   {
-   "p": "Simple coordination for group events",
-   "a": [
-    "neighbors",
-    "classrooms",
-    "roommates"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Opens in WhatsApp",
-    "Shareable result card"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51010129"
-  },
-  {
    "p": "A polite nag for to-dos",
    "a": [
     "new parents",
-    "students",
-    "teachers"
+    "teachers",
+    "students"
    ],
    "t": [
-    "Syncs with a calendar",
-    "Works offline",
-    "One screen only"
+    "Uses a single button",
+    "One screen only",
+    "Sends one daily nudge"
    ],
    "source": "dev.to",
    "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1"
   },
   {
-   "p": "A one-screen app for focus time",
+   "p": "A daily tip for using prompting",
    "a": [
-    "freelancers",
+    "office workers",
     "teachers",
     "students"
    ],
    "t": [
-    "Sends one daily nudge",
-    "Syncs with a calendar",
-    "One screen only"
+    "Uses a single button",
+    "Zero sign-up",
+    "Powered by a chatbot"
    ],
-   "source": "dev.to",
-   "url": "https://dev.to/basteez/bonooru-devlog-6-the-song-reaches-the-switch-almost-every-note-3d2h"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51039292"
   },
   {
-   "p": "A quick idea generator for writing",
+   "p": "A quick idea generator for photos",
    "a": [
-    "hobbyists",
     "artists",
-    "friends"
+    "friends",
+    "teenagers"
    ],
    "t": [
+    "Has a countdown timer",
     "Uses a single button",
-    "Works offline",
-    "Has a countdown timer"
+    "Includes a mascot"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
+  },
+  {
+   "p": "A cheat-sheet app for SQL",
+   "a": [
+    "junior developers",
+    "self-taught developers",
+    "bootcamp grads"
+   ],
+   "t": [
+    "Has a leaderboard",
+    "Gamified with badges",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51043969"
+  },
+  {
+   "p": "A weekly music challenge",
+   "a": [
+    "hobbyists",
+    "students",
+    "artists"
+   ],
+   "t": [
+    "Has a countdown timer",
+    "Uses a single button",
+    "Shareable result card"
    ],
    "source": "dev.to",
    "url": "https://dev.to/rfoel/every-exercise-in-my-training-app-is-a-3d-mannequin-none-is-a-video-b37"
   },
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "Share your games in one tap",
    "a": [
-    "office workers",
-    "teachers",
-    "freelancers"
+    "hobbyists",
+    "artists",
+    "students"
    ],
    "t": [
     "Shareable result card",
-    "Uses a single button",
-    "Reads out loud"
+    "Has a countdown timer",
+    "Includes a mascot"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51036380"
+   "url": "https://news.ycombinator.com/item?id=51048456"
   },
   {
    "p": "A plain-English guide to AI tools",
    "a": [
     "teachers",
-    "students",
-    "small shops"
-   ],
-   "t": [
-    "Shareable result card",
-    "Reads out loud",
-    "Uses a single button"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51035792"
-  },
-  {
-   "p": "A plain-English guide to prompting",
-   "a": [
     "small shops",
-    "students",
-    "freelancers"
+    "students"
    ],
    "t": [
-    "Reads out loud",
     "Uses a single button",
-    "Shareable result card"
+    "Powered by a chatbot",
+    "Reads out loud"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51035112"
+   "url": "https://news.ycombinator.com/item?id=51045916"
   },
   {
-   "p": "A calmer way to manage focus time",
+   "p": "A 10-second daily check-in for sleep",
    "a": [
-    "teachers",
-    "freelancers",
-    "new parents"
-   ],
-   "t": [
-    "Works offline",
-    "Uses a single button",
-    "One screen only"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51035703"
-  },
-  {
-   "p": "A cheat-sheet app for the terminal",
-   "a": [
-    "self-taught developers",
-    "bootcamp grads",
-    "career switchers"
-   ],
-   "t": [
-    "Has a leaderboard",
-    "Built around a streak",
-    "Works offline"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51033528"
-  },
-  {
-   "p": "Share your photos in one tap",
-   "a": [
-    "teenagers",
-    "hobbyists",
-    "friends"
+    "office workers",
+    "new parents",
+    "beginners"
    ],
    "t": [
     "Includes a mascot",
     "Uses a single button",
-    "Has a countdown timer"
+    "Sends one daily nudge"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
+   "url": "https://dev.to/anwar_nairi/vex-the-programming-language-for-humans-that-like-to-sleep-at-night-1fi4"
   }
  ]
 }
