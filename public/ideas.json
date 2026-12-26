@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-25T11:59:23.230Z",
+ "updated": "2026-12-26T11:30:19.311Z",
  "items": [
   {
-   "p": "A weekly photos challenge",
-   "a": [
-    "hobbyists",
-    "friends",
-    "teenagers"
-   ],
-   "t": [
-    "Works offline",
-    "Shareable result card",
-    "Uses a single button"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/21ar/open-ui"
-  },
-  {
-   "p": "A daily tip for using AI",
+   "p": "Everyday jobs made easier with AI",
    "a": [
     "teachers",
     "small shops",
-    "students"
+    "office workers"
    ],
    "t": [
     "Zero sign-up",
@@ -32,199 +17,229 @@
    "url": "https://github.com/yetone/alma"
   },
   {
-   "p": "Everyday jobs made easier with AI",
+   "p": "Share your games in one tap",
    "a": [
-    "freelancers",
-    "office workers",
-    "teachers"
+    "artists",
+    "hobbyists",
+    "students"
    ],
    "t": [
-    "Uses a single button",
-    "Reads out loud",
-    "Shareable result card"
+    "Shareable result card",
+    "Has a countdown timer",
+    "Works offline"
    ],
    "source": "GitHub",
-   "url": "https://github.com/khang99kl/ai-pentest"
+   "url": "https://github.com/21ar/open-ui"
   },
   {
-   "p": "A friendlier way to handle budgeting",
+   "p": "A friendlier way to handle expense tracking",
    "a": [
-    "freelancers",
-    "couples",
-    "street vendors"
+    "students",
+    "small shops",
+    "freelancers"
    ],
    "t": [
+    "Works over SMS",
     "One screen only",
-    "Zero sign-up",
-    "Pay what you want"
+    "Works offline"
    ],
    "source": "GitHub",
    "url": "https://github.com/adaptyteam/paywall-expert"
   },
   {
-   "p": "Everyday jobs made easier with AI tools",
+   "p": "A daily tip for using AI tools",
    "a": [
     "small shops",
-    "office workers",
+    "students",
     "freelancers"
    ],
    "t": [
-    "Zero sign-up",
+    "Reads out loud",
+    "Powered by a chatbot",
+    "Shareable result card"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/pingdotgg/t3os"
+  },
+  {
+   "p": "A study buddy for languages",
+   "a": [
+    "immigrants",
+    "travelers",
+    "job seekers"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Works offline",
+    "Reads out loud"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+  },
+  {
+   "p": "A daily tip for using prompting",
+   "a": [
+    "small shops",
+    "teachers",
+    "students"
+   ],
+   "t": [
     "Shareable result card",
-    "Powered by a chatbot"
+    "Uses a single button",
+    "Reads out loud"
    ],
    "source": "GitHub",
    "url": "https://github.com/erfanzar/inferrax"
   },
   {
+   "p": "A daily tip for using AI",
+   "a": [
+    "office workers",
+    "students",
+    "small shops"
+   ],
+   "t": [
+    "Reads out loud",
+    "Powered by a chatbot",
+    "Uses a single button"
+   ],
+   "source": "GitHub",
+   "url": "https://github.com/ConnorAILaurent/PawMuse"
+  },
+  {
    "p": "A plain-English guide to AI",
    "a": [
-    "teachers",
-    "office workers",
+    "small shops",
+    "freelancers",
     "students"
    ],
    "t": [
-    "Zero sign-up",
+    "Uses a single button",
     "Shareable result card",
-    "Powered by a chatbot"
+    "Zero sign-up"
    ],
-   "source": "GitHub",
-   "url": "https://github.com/context-dot-dev/slopsans"
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51026332"
+  },
+  {
+   "p": "Everyday jobs made easier with prompting",
+   "a": [
+    "freelancers",
+    "students",
+    "teachers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Zero sign-up",
+    "Reads out loud"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51022963"
   },
   {
    "p": "A no-signup way to run group events",
    "a": [
-    "sports clubs",
     "neighbors",
+    "classrooms",
     "roommates"
    ],
    "t": [
-    "Works from a QR code",
+    "Opens in WhatsApp",
     "Works over SMS",
-    "Opens in WhatsApp"
+    "Zero sign-up"
    ],
    "source": "dev.to",
    "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94"
   },
   {
-   "p": "A polite nag for to-dos",
+   "p": "A weekly games challenge",
    "a": [
-    "new parents",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Uses a single button",
-    "One screen only",
-    "Sends one daily nudge"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1"
-  },
-  {
-   "p": "A daily tip for using prompting",
-   "a": [
-    "office workers",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Uses a single button",
-    "Zero sign-up",
-    "Powered by a chatbot"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51039292"
-  },
-  {
-   "p": "A quick idea generator for photos",
-   "a": [
-    "artists",
+    "teenagers",
     "friends",
-    "teenagers"
+    "hobbyists"
    ],
    "t": [
-    "Has a countdown timer",
-    "Uses a single button",
-    "Includes a mascot"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
-  },
-  {
-   "p": "A cheat-sheet app for SQL",
-   "a": [
-    "junior developers",
-    "self-taught developers",
-    "bootcamp grads"
-   ],
-   "t": [
-    "Has a leaderboard",
-    "Gamified with badges",
-    "Works offline"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51043969"
-  },
-  {
-   "p": "A weekly music challenge",
-   "a": [
-    "hobbyists",
-    "students",
-    "artists"
-   ],
-   "t": [
-    "Has a countdown timer",
-    "Uses a single button",
+    "Works offline",
+    "Includes a mascot",
     "Shareable result card"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/rfoel/every-exercise-in-my-training-app-is-a-3d-mannequin-none-is-a-video-b37"
-  },
-  {
-   "p": "Share your games in one tap",
-   "a": [
-    "hobbyists",
-    "artists",
-    "students"
-   ],
-   "t": [
-    "Shareable result card",
-    "Has a countdown timer",
-    "Includes a mascot"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51048456"
   },
   {
-   "p": "A plain-English guide to AI tools",
+   "p": "A cheat-sheet app for APIs",
    "a": [
-    "teachers",
-    "small shops",
+    "junior developers",
+    "self-taught developers",
+    "career switchers"
+   ],
+   "t": [
+    "Built around a streak",
+    "One screen only",
+    "Gamified with badges"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51051509"
+  },
+  {
+   "p": "Learn the terminal in 10 minutes a day",
+   "a": [
+    "junior developers",
+    "students",
+    "career switchers"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Has a leaderboard",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51051388"
+  },
+  {
+   "p": "A one-screen app for reminders",
+   "a": [
+    "new parents",
+    "remote workers",
     "students"
    ],
    "t": [
     "Uses a single button",
-    "Powered by a chatbot",
-    "Reads out loud"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51045916"
-  },
-  {
-   "p": "A 10-second daily check-in for sleep",
-   "a": [
-    "office workers",
-    "new parents",
-    "beginners"
-   ],
-   "t": [
-    "Includes a mascot",
-    "Uses a single button",
-    "Sends one daily nudge"
+    "Syncs with a calendar",
+    "One screen only"
    ],
    "source": "dev.to",
-   "url": "https://dev.to/anwar_nairi/vex-the-programming-language-for-humans-that-like-to-sleep-at-night-1fi4"
+   "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1"
+  },
+  {
+   "p": "A plain-English guide to debugging",
+   "a": [
+    "bootcamp grads",
+    "junior developers",
+    "students"
+   ],
+   "t": [
+    "One screen only",
+    "Works offline",
+    "Has a leaderboard"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51054032"
+  },
+  {
+   "p": "A weekly photos challenge",
+   "a": [
+    "artists",
+    "hobbyists",
+    "friends"
+   ],
+   "t": [
+    "Uses a single button",
+    "Shareable result card",
+    "Includes a mascot"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
   }
  ]
 }
