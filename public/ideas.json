@@ -1,188 +1,218 @@
 {
- "updated": "2026-12-27T11:39:07.874Z",
+ "updated": "2026-12-28T13:58:51.016Z",
  "items": [
-  {
-   "p": "A plain-English guide to AI",
-   "a": [
-    "freelancers",
-    "teachers",
-    "office workers"
-   ],
-   "t": [
-    "Shareable result card",
-    "Zero sign-up",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/yetone/alma"
-  },
-  {
-   "p": "A weekly writing challenge",
-   "a": [
-    "students",
-    "teenagers",
-    "friends"
-   ],
-   "t": [
-    "Uses a single button",
-    "Has a countdown timer",
-    "Shareable result card"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/21ar/open-ui"
-  },
   {
    "p": "Everyday jobs made easier with AI",
    "a": [
     "office workers",
     "freelancers",
-    "students"
+    "teachers"
    ],
    "t": [
-    "Powered by a chatbot",
+    "Shareable result card",
     "Uses a single button",
-    "Shareable result card"
+    "Zero sign-up"
    ],
    "source": "GitHub",
-   "url": "https://github.com/pingdotgg/t3os"
+   "url": "https://github.com/yetone/alma"
   },
   {
-   "p": "A cheat-sheet app for SQL",
+   "p": "Learn the terminal in 10 minutes a day",
    "a": [
-    "junior developers",
     "self-taught developers",
+    "students",
     "career switchers"
    ],
    "t": [
-    "Gamified with badges",
-    "Works offline",
-    "Built around a streak"
+    "One screen only",
+    "Has a leaderboard",
+    "Works offline"
    ],
    "source": "GitHub",
    "url": "https://github.com/rysana-os/ftlc"
   },
   {
-   "p": "Dead-simple expense tracking",
+   "p": "Invoicing on a single screen",
    "a": [
     "freelancers",
-    "students",
-    "couples"
+    "small shops",
+    "street vendors"
    ],
    "t": [
-    "Works over SMS",
     "Zero sign-up",
-    "One screen only"
+    "Works over SMS",
+    "Pay what you want"
    ],
    "source": "GitHub",
    "url": "https://github.com/adaptyteam/paywall-expert"
   },
   {
-   "p": "A study buddy for languages",
+   "p": "Bite-sized languages on your phone",
    "a": [
-    "travelers",
-    "teachers",
-    "students"
+    "immigrants",
+    "students",
+    "job seekers"
    ],
    "t": [
+    "Reads out loud",
     "Daily five-minute limit",
-    "Has a leaderboard",
-    "Gamified with badges"
+    "Has a leaderboard"
    ],
    "source": "GitHub",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
   },
   {
-   "p": "A plain-English guide to prompting",
+   "p": "Everyday jobs made easier with prompting",
    "a": [
-    "students",
-    "small shops",
-    "freelancers"
+    "freelancers",
+    "office workers",
+    "small shops"
    ],
    "t": [
-    "Powered by a chatbot",
-    "Zero sign-up",
-    "Reads out loud"
+    "Uses a single button",
+    "Reads out loud",
+    "Shareable result card"
    ],
    "source": "GitHub",
    "url": "https://github.com/erfanzar/inferrax"
   },
   {
-   "p": "A daily tip for using AI",
-   "a": [
-    "office workers",
-    "teachers",
-    "small shops"
-   ],
-   "t": [
-    "Zero sign-up",
-    "Shareable result card",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/ConnorAILaurent/PawMuse"
-  },
-  {
    "p": "Planning group events without the chaos",
    "a": [
-    "roommates",
-    "sports clubs",
-    "church groups"
+    "neighbors",
+    "classrooms",
+    "sports clubs"
    ],
    "t": [
+    "Works over SMS",
     "Zero sign-up",
-    "Shareable result card",
-    "Opens in WhatsApp"
+    "Shareable result card"
    ],
    "source": "dev.to",
    "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94"
   },
   {
-   "p": "A weekly games challenge",
+   "p": "Languages, made social",
    "a": [
-    "friends",
-    "students",
-    "artists"
+    "travelers",
+    "immigrants",
+    "students"
    ],
    "t": [
-    "Works offline",
-    "Includes a mascot",
-    "Shareable result card"
+    "Daily five-minute limit",
+    "Has a leaderboard",
+    "Works offline"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51048456"
+   "url": "https://news.ycombinator.com/item?id=51051890"
   },
   {
-   "p": "A polite nag for reminders",
+   "p": "A one-screen app for to-dos",
    "a": [
-    "remote workers",
     "students",
+    "teachers",
     "freelancers"
    ],
    "t": [
+    "One screen only",
     "Uses a single button",
-    "Sends one daily nudge",
-    "Works offline"
+    "Syncs with a calendar"
    ],
    "source": "dev.to",
    "url": "https://dev.to/necoz/localwriteagent-mcp-part-2-anti-tool-poisoning-docker-self-hosting-and-isolated-opencode-tasks-4co1"
   },
   {
-   "p": "Share your photos in one tap",
+   "p": "A plain-English guide to prompting",
    "a": [
-    "hobbyists",
-    "artists",
+    "small shops",
+    "students",
+    "teachers"
+   ],
+   "t": [
+    "Shareable result card",
+    "Uses a single button",
+    "Reads out loud"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3"
+  },
+  {
+   "p": "A weekly photos challenge",
+   "a": [
+    "teenagers",
+    "students",
     "friends"
    ],
    "t": [
+    "Shareable result card",
     "Works offline",
-    "Uses a single button",
-    "Shareable result card"
+    "Has a countdown timer"
    ],
    "source": "dev.to",
    "url": "https://dev.to/soumyadeepdey/close-your-eyes-to-take-a-photo-with-your-eyes-open-3536"
   },
   {
-   "p": "A quick idea generator for drawing",
+   "p": "A daily tip for using AI",
+   "a": [
+    "freelancers",
+    "office workers",
+    "small shops"
+   ],
+   "t": [
+    "Uses a single button",
+    "Shareable result card",
+    "Powered by a chatbot"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/codeswithroh/i-told-an-ai-agent-to-say-ok-its-first-request-was-44798-bytes-34ma"
+  },
+  {
+   "p": "A kinder way to keep up with mood",
+   "a": [
+    "retirees",
+    "new parents",
+    "beginners"
+   ],
+   "t": [
+    "Runs on a smartwatch",
+    "Includes a mascot",
+    "Built around a streak"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/acoder123/i-built-an-entire-civilisation-that-transforms-with-your-mood-2og2"
+  },
+  {
+   "p": "A cheat-sheet app for the terminal",
+   "a": [
+    "self-taught developers",
+    "bootcamp grads",
+    "career switchers"
+   ],
+   "t": [
+    "Gamified with badges",
+    "Built around a streak",
+    "Has a leaderboard"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51085525"
+  },
+  {
+   "p": "A weekly games challenge",
+   "a": [
+    "teenagers",
+    "artists",
+    "friends"
+   ],
+   "t": [
+    "Uses a single button",
+    "Works offline",
+    "Includes a mascot"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51080528"
+  },
+  {
+   "p": "Share your drawing in one tap",
    "a": [
     "students",
     "teenagers",
@@ -190,41 +220,56 @@
    ],
    "t": [
     "Includes a mascot",
+    "Uses a single button",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51080451"
+  },
+  {
+   "p": "A quick idea generator for photos",
+   "a": [
+    "artists",
+    "hobbyists",
+    "students"
+   ],
+   "t": [
+    "Includes a mascot",
     "Shareable result card",
-    "Works offline"
+    "Uses a single button"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51069311"
+   "url": "https://news.ycombinator.com/item?id=51086939"
   },
   {
-   "p": "A cheat-sheet app for APIs",
+   "p": "A study buddy for languages",
    "a": [
-    "junior developers",
     "students",
-    "self-taught developers"
+    "teachers",
+    "job seekers"
    ],
    "t": [
-    "Built around a streak",
+    "Works offline",
     "Has a leaderboard",
-    "Works offline"
+    "Gamified with badges"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51070499"
+   "url": "https://news.ycombinator.com/item?id=51081954"
   },
   {
-   "p": "A plain-English guide to APIs",
+   "p": "A cheat-sheet app for Git",
    "a": [
+    "career switchers",
     "bootcamp grads",
-    "self-taught developers",
-    "junior developers"
+    "students"
    ],
    "t": [
-    "One screen only",
     "Gamified with badges",
-    "Works offline"
+    "One screen only",
+    "Built around a streak"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51069483"
+   "url": "https://news.ycombinator.com/item?id=51081239"
   }
  ]
 }
