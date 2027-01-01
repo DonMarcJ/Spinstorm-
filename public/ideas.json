@@ -1,120 +1,45 @@
 {
- "updated": "2026-12-31T12:55:37.687Z",
+ "updated": "2027-01-01T13:28:08.777Z",
  "items": [
-  {
-   "p": "Learn the terminal in 10 minutes a day",
-   "a": [
-    "students",
-    "junior developers",
-    "self-taught developers"
-   ],
-   "t": [
-    "One screen only",
-    "Has a leaderboard",
-    "Gamified with badges"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/rysana-os/ftlc"
-  },
-  {
-   "p": "Everyday jobs made easier with prompting",
-   "a": [
-    "freelancers",
-    "teachers",
-    "students"
-   ],
-   "t": [
-    "Shareable result card",
-    "Powered by a chatbot",
-    "Reads out loud"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/AliSharjeell/BUADive"
-  },
-  {
-   "p": "Bite-sized languages on your phone",
-   "a": [
-    "immigrants",
-    "job seekers",
-    "students"
-   ],
-   "t": [
-    "Reads out loud",
-    "Works offline",
-    "Gamified with badges"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
-  },
   {
    "p": "A daily tip for using AI",
    "a": [
     "office workers",
-    "teachers",
-    "small shops"
+    "small shops",
+    "teachers"
    ],
    "t": [
-    "Uses a single button",
+    "Powered by a chatbot",
     "Shareable result card",
-    "Zero sign-up"
+    "Reads out loud"
    ],
    "source": "GitHub",
    "url": "https://github.com/colombo-77/Trapman"
   },
   {
-   "p": "A cheat-sheet app for Git",
-   "a": [
-    "junior developers",
-    "career switchers",
-    "students"
-   ],
-   "t": [
-    "Has a leaderboard",
-    "One screen only",
-    "Gamified with badges"
-   ],
-   "source": "GitHub",
-   "url": "https://github.com/kklemon/gpucc"
-  },
-  {
-   "p": "Everyday jobs made easier with AI",
-   "a": [
-    "office workers",
-    "teachers",
-    "freelancers"
-   ],
-   "t": [
-    "Shareable result card",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51102137"
-  },
-  {
-   "p": "A quick idea generator for music",
+   "p": "Everyday jobs made easier with AI tools",
    "a": [
     "students",
-    "teenagers",
-    "friends"
+    "teachers",
+    "office workers"
    ],
    "t": [
-    "Has a countdown timer",
-    "Works offline",
-    "Includes a mascot"
+    "Uses a single button",
+    "Powered by a chatbot",
+    "Reads out loud"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51094636"
+   "source": "GitHub",
+   "url": "https://github.com/anomalyco/bleed"
   },
   {
-   "p": "A plain-English guide to SQL",
+   "p": "A cheat-sheet app for APIs",
    "a": [
     "students",
     "bootcamp grads",
-    "junior developers"
+    "career switchers"
    ],
    "t": [
-    "Works offline",
+    "One screen only",
     "Has a leaderboard",
     "Gamified with badges"
    ],
@@ -122,94 +47,154 @@
    "url": "https://news.ycombinator.com/item?id=51079151"
   },
   {
-   "p": "A calmer way to manage your schedule",
+   "p": "A one-screen app for to-dos",
    "a": [
-    "teachers",
     "new parents",
-    "freelancers"
+    "teachers",
+    "remote workers"
    ],
    "t": [
     "Syncs with a calendar",
-    "Sends one daily nudge",
-    "One screen only"
+    "Works offline",
+    "Sends one daily nudge"
    ],
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51102057"
   },
   {
-   "p": "Everyday jobs made easier with AI tools",
+   "p": "Share your games in one tap",
    "a": [
-    "office workers",
-    "small shops",
-    "teachers"
-   ],
-   "t": [
-    "Shareable result card",
-    "Reads out loud",
-    "Zero sign-up"
-   ],
-   "source": "dev.to",
-   "url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3"
-  },
-  {
-   "p": "A study buddy for languages",
-   "a": [
-    "students",
-    "teachers",
-    "immigrants"
+    "artists",
+    "teenagers",
+    "friends"
    ],
    "t": [
     "Works offline",
-    "Gamified with badges",
-    "Has a leaderboard"
+    "Shareable result card",
+    "Has a countdown timer"
    ],
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51113247"
+   "source": "dev.to",
+   "url": "https://dev.to/kakeroth/i-made-a-kabaddi-game-it-was-too-easy-then-nauseating-then-it-froze-for-everyone-l0g"
   },
   {
-   "p": "A plain-English guide to Git",
+   "p": "A plain-English guide to AI",
    "a": [
-    "junior developers",
-    "self-taught developers",
-    "career switchers"
+    "students",
+    "office workers",
+    "freelancers"
    ],
    "t": [
-    "Has a leaderboard",
-    "One screen only",
-    "Gamified with badges"
+    "Powered by a chatbot",
+    "Reads out loud",
+    "Uses a single button"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51120331"
+   "url": "https://news.ycombinator.com/item?id=51096951"
+  },
+  {
+   "p": "A one-screen app for focus time",
+   "a": [
+    "freelancers",
+    "students",
+    "remote workers"
+   ],
+   "t": [
+    "Uses a single button",
+    "Sends one daily nudge",
+    "Works offline"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51145206"
+  },
+  {
+   "p": "A calmer way to manage focus time",
+   "a": [
+    "students",
+    "remote workers",
+    "new parents"
+   ],
+   "t": [
+    "Works offline",
+    "Syncs with a calendar",
+    "Sends one daily nudge"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/tuskek-es-gyokerek/devto-talk-nonlinear-timeline-focus-on-2026-13lh"
+  },
+  {
+   "p": "Everyday jobs made easier with AI",
+   "a": [
+    "small shops",
+    "teachers",
+    "office workers"
+   ],
+   "t": [
+    "Powered by a chatbot",
+    "Shareable result card",
+    "Uses a single button"
+   ],
+   "source": "dev.to",
+   "url": "https://dev.to/sranswal/i-built-an-ai-gym-bro-because-typing-between-sets-sucks-28dd"
+  },
+  {
+   "p": "A quick idea generator for games",
+   "a": [
+    "friends",
+    "hobbyists",
+    "artists"
+   ],
+   "t": [
+    "Works offline",
+    "Includes a mascot",
+    "Uses a single button"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51144177"
+  },
+  {
+   "p": "Everyday jobs made easier with prompting",
+   "a": [
+    "office workers",
+    "freelancers",
+    "students"
+   ],
+   "t": [
+    "Uses a single button",
+    "Shareable result card",
+    "Zero sign-up"
+   ],
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51141439"
   },
   {
    "p": "A 10-second daily check-in for mood",
    "a": [
-    "beginners",
-    "new parents",
-    "night-shift workers"
+    "night-shift workers",
+    "office workers",
+    "retirees"
    ],
    "t": [
     "Built around a streak",
-    "Runs on a smartwatch",
-    "Uses a single button"
+    "Uses a single button",
+    "Includes a mascot"
    ],
    "source": "dev.to",
    "url": "https://dev.to/acoder123/i-built-an-entire-civilisation-that-transforms-with-your-mood-2og2"
   },
   {
-   "p": "A quick idea generator for games",
+   "p": "A study buddy for languages",
    "a": [
-    "teenagers",
-    "friends",
-    "students"
+    "travelers",
+    "students",
+    "job seekers"
    ],
    "t": [
-    "Works offline",
-    "Has a countdown timer",
-    "Includes a mascot"
+    "Has a leaderboard",
+    "Daily five-minute limit",
+    "Reads out loud"
    ],
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51126490"
+   "url": "https://news.ycombinator.com/item?id=51144026"
   }
  ]
 }
